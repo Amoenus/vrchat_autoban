@@ -20,7 +20,7 @@ dev = [
     "mypy==1.15.0",
     "types-requests==2.32.0.20250515",
     "pylint==3.3.7",
-    "autopep8==2.3.2",
+    "autopep8==2.4.0",
     "black==25.1.0",
     "pylance==0.27.1",
     "pyright==1.1.400",
